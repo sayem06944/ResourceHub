@@ -36,19 +36,21 @@ Covers hardware fundamentals, synthesizable Verilog RTL, self-checking verificat
 
 
 
-### Domain 3: [Digital Physical Design]
-•⁠  ⁠[01 - Digital Electronics](Digital_Physical_Design/1.Digital_Electronics/)
-•⁠  ⁠[02 - CMOS and MOSFET](Digital_Physical_Design/2.CMOS_and_MOSFET/)
-•⁠  ⁠[03 - RTL](Digital_Physical_Design/3.RTL/)
-•⁠  ⁠[04 - Linux and Tcl](Digital_Physical_Design/4.Linux_and_Tcl/)
-•⁠  ⁠[05 - Logic Synthesis](Digital_Physical_Design/5.Logic_Synthesis/)
-•⁠  ⁠[06 - Static Timing Analysis](Digital_Physical_Design/6.Static_Timing_Analysis/)
-•⁠  ⁠[07 - Floorplanning](Digital_Physical_Design/7.Floorplanning/)
-•⁠  ⁠[08 - Power Planning](Digital_Physical_Design/8.Power_Planning/)
-•⁠  ⁠[09 - Placement and Optimization](Digital_Physical_Design/9.Placement_and_Optimization/)
-•⁠  ⁠[10 - Clock Tree Synthesis](Digital_Physical_Design/10.Clock_Tree_Synthesis/)
-•⁠  ⁠[11 - Routing](Digital_Physical_Design/11.Routing/)
-•⁠  ⁠[12 - Timing Closure and ECO](Digital_Physical_Design/12.Timing_Closure_and_ECO/)
-•⁠  ⁠[13 - Physical Verification](Digital_Physical_Design/13.Physical_Verification/)
-•⁠  ⁠[14 - Signoff and GDSII](Digital_Physical_Design/14.Signoff_and_GDSII/)
+## Domain 3: Digital Physical Design
 
+| Stage | Topic | Focus Areas |
+| :--- | :--- | :--- |
+| **01** | [Digital Electronics](./Digital%20Physical%20Design/1.Digital%20Electronics/learning-path.md) | Digital logic fundamentals |
+| **02** | [CMOS and MOSFET](./Digital%20Physical%20Design/2.CMOS%20and%20MOSFET/learning-path.md) | Transistor and CMOS device basics |
+| **03** | [RTL](./Digital%20Physical%20Design/3.RTL/learning-path.md) | Register-transfer level design |
+| **04** | [Linux and Tcl](./Digital%20Physical%20Design/4.Linux%20and%20Tcl/learning-path.md) | Shell scripting and Tcl automation |
+| **05** | [Logic Synthesis](./Digital%20Physical%20Design/5.Logic%20Synthesis/learning-path.md) | RTL-to-gate netlist synthesis |
+| **06** | [Static Timing Analysis](./Digital%20Physical%20Design/6.Static%20Timing%20Analysis/learning-path.md) | STA timing checks and constraints |
+| **07** | [Floorplanning](./Digital%20Physical%20Design/7.Floorplanning/learning-path.md) | Die sizing, macros, and block placement |
+| **08** | [Power Planning](./Digital%20Physical%20Design/8.Power%20Planning/learning-path.md) | Power grid and IR drop planning |
+| **09** | [Placement and Optimization](./Digital%20Physical%20Design/9.Placement%20and%20Optimization/learning-path.md) | Standard cell placement and timing/area optimization |
+| **10** | [Clock Tree Synthesis](./Digital%20Physical%20Design/10.Clock%20Tree%20Synthesis/learning-path.md) | Clock distribution and skew/latency balancing |
+| **11** | [Routing](./Digital%20Physical%20Design/11.Routing/learning-path.md) | Global and detailed signal routing |
+| **12** | [Timing Closure and ECO](./Digital%20Physical%20Design/12.Timing%20Closure%20and%20ECO/learning-path.md) | Setup/hold closure and engineering change orders |
+| **13** | [Physical Verification](./Digital%20Physical%20Design/13.Physical%20Verification/learning-path.md) | DRC, LVS, and physical checks |
+| **14** | [Signoff and GDSII](./Digital%20Physical%20Design/14.Signoff%20and%20GDSII/learning-path.md) | Final signoff checks and GDSII tapeout |
